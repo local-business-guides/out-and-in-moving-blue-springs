@@ -54,4 +54,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/out-and-in-moving-blue-springs/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/out-and-in-moving-blue-springs/news/rss.xml)
-- [Main resource site](https://out-and-in-moving-blue-springs.localbusinesses1.chatgpt.site/news/2026-12-09-blue-springs-residents-can-review-new-moving-resources-on/)
+- [Main resource site](https://out-and-in-moving-blue-springs.localbusinesses1.chatgpt.site/news/2026-12-16-out-in-moving-adds-a-guide-youtube-video-and-podcast-for/)
