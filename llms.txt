@@ -13,6 +13,7 @@
 - Piano moving service
 
 ## Guides
+- [Find movers mo near me in Blue Springs](https://local-business-guides.github.io/out-and-in-moving-blue-springs/movers-mo-near-me/): Searching for movers mo near me? Plan your Blue Springs move with clear scope, packing and lifting options. Call Out & In Moving to discuss dates.
 - [movers Blue Springs MO for a planned move](https://local-business-guides.github.io/out-and-in-moving-blue-springs/movers-blue-springs-mo/): Hire movers Blue Springs MO homeowners can plan with, from packing to piano handling. Call Out & In Moving in Blue Springs to discuss your move.
 - [Moving Company Blue Springs MO Homeowners Can Plan With](https://local-business-guides.github.io/out-and-in-moving-blue-springs/moving-company-blue-springs-mo/): Need a moving company Blue Springs MO residents can plan with? Get help organizing your move in Blue Springs, then call Out & In Moving to discuss dates.
 - [Local Movers Blue Springs MO for Your Next Move](https://local-business-guides.github.io/out-and-in-moving-blue-springs/local-movers-blue-springs-mo/): Hiring local movers Blue Springs MO? Get a practical plan for your home or office move, then call Out & In Moving to review your needs and dates.
@@ -31,7 +32,6 @@
 - [movers mo in blue springs, a customer planning guide](https://local-business-guides.github.io/out-and-in-moving-blue-springs/movers-mo-in-blue-springs/): Find movers mo in blue springs for help with home or office moves, packing and heavy items. Call Out & In Moving to discuss your Blue Springs plans.
 - [Choosing the best movers mo Blue Springs](https://local-business-guides.github.io/out-and-in-moving-blue-springs/best-movers-mo-blue-springs/): Plan packing, furniture and heavy-item help with best movers mo Blue Springs. Call Out & In Moving to discuss your Blue Springs move today.
 - [Questions for the best movers mo in blue springs](https://local-business-guides.github.io/out-and-in-moving-blue-springs/best-movers-mo-in-blue-springs/): Sort out moving-day tasks and specialty handling with best movers mo in blue springs. Call Out & In Moving to discuss your Blue Springs plans.
-- [Find movers mo near me in Blue Springs](https://local-business-guides.github.io/out-and-in-moving-blue-springs/movers-mo-near-me/): Searching for movers mo near me? Plan your Blue Springs move with clear scope, packing and lifting options. Call Out & In Moving to discuss dates.
 - [Plan with local movers mo Blue Springs](https://local-business-guides.github.io/out-and-in-moving-blue-springs/local-movers-mo-blue-springs/): Need local movers mo Blue Springs? Get help planning packing, furniture and move-day tasks in Blue Springs. Call Out & In Moving to talk through it.
 - [top rated movers mo Blue Springs for your move](https://local-business-guides.github.io/out-and-in-moving-blue-springs/top-rated-movers-mo-blue-springs/): Compare top rated movers mo Blue Springs by asking about planning, access and specialty items. Talk with Out & In Moving in Blue Springs today.
 - [Questions to ask mover companies Blue Springs](https://local-business-guides.github.io/out-and-in-moving-blue-springs/mover-companies-blue-springs/): Comparing mover companies Blue Springs? Get help planning a home or office move, from packing to heavy items. Call Out & In Moving today.
@@ -54,4 +54,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/out-and-in-moving-blue-springs/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/out-and-in-moving-blue-springs/news/rss.xml)
-- [Main resource site](https://out-and-in-moving-blue-springs.localbusinesses1.chatgpt.site/news/2026-12-16-out-in-moving-adds-a-guide-youtube-video-and-podcast-for/)
+- [Main resource site](https://out-in-moving-blue-springs.localwebsites.chatgpt.site)
